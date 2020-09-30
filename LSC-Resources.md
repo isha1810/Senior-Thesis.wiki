@@ -17,5 +17,28 @@ Upon login, you will see a list of machines that you can use on the CIT cluster 
 
 # Information on useful GW data-analysis resources (using `pycbc`):
 
-- How to make template banks: there are detailed tutorials on how to make a bank of templates for non-spinning binaries / aligned-spin binaries, using different algorithms [here](http://pycbc.org/pycbc/latest/html/tmpltbank.html).
-- Filtering a set of simulated signals with your template bank: [this machinery](http://pycbc.org/pycbc/latest/html/banksim.html) in pycbc works quite well for this purpose. For your project this will be utilized often.
+## Making search template banks
+
+There are detailed tutorials on how to make a bank of templates for non-spinning binaries / aligned-spin binaries, using different algorithms [here](http://pycbc.org/pycbc/latest/html/tmpltbank.html). For e.g. a bank over non-spinning space can be constructed with
+
+```
+pycbc_geom_nonspinbank \
+ --pn-order twoPN \
+ --f0 40 \
+ --f-low 40 \
+ --f-upper 2048 \
+ --delta-f 0.01 \
+ --min-match 0.97 \
+ --min-mass1 2.0 --min-mass2 2.0 \
+ --max-mass1 3. --max-mass2 3. \
+ --calculate-ethinca-metric \
+ --filter-cutoff SchwarzISCO \
+ --psd-model aLIGOZeroDetHighPower \
+ --output-file myNonSpin.xml \
+ --verbose
+```
+
+
+## Filtering a set of simulated signals with your template bank
+
+[This machinery](http://pycbc.org/pycbc/latest/html/banksim.html) in pycbc works quite well for this purpose. For your project this will be utilized often.
