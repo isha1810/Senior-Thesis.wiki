@@ -38,6 +38,17 @@ pycbc_geom_nonspinbank \
  --verbose
 ```
 
+Meaning of these inputs:
+- `--pn-order` : In the parameter space of BHBH binaries where templates are placed as points, we need a measure of distance, i.e. a metric. Given two points in this parameter space, this metric can be used to compute the amount of correlation between waveforms corresponding to each of those points, or in other words the "distance" between them. The further apart those points are, the higher will be this "distance" and lower will be the correlation between the waveforms.
+- `--f-low`, `--f-upper` : Note that computing "distance" or correlation between two points in the parameter space requires computing a correlation integral. These frequencies are the lower and upper frequency cutoffs of that integral.
+- `--delta-f` : this is the sampling rate used (in frequency space) when generating the template waveform corresponding to any point in the parameter space.
+- `--min-mass?`, `--max-mass?` : ranges of individual BH masses within which to place templates.
+- `--psd-model` : this is the noise model for LIGO interferometer one wants to use when computing the correlation integral that gives the "distance" between points in BH-BH parameter space. The choice `aLIGOZeroDetHighPower` corresponds to the design noise curve that LIGO hopes to achieve at the end of its construction.
+
+
+Template banks are output in an XML format that can be explored with available tools, such as `ligolw_print`. This should be available on LDG clusters as is.
+
+
 
 ## Filtering a set of simulated signals with your template bank
 
