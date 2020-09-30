@@ -1,4 +1,4 @@
-# Information on useful LSC resources
+# Information on useful LSC computing resources
 
 (Don't forget to login to the pages below with `LIGO.org` credentials, or you'd see very limited parts of each page!)
 
@@ -14,3 +14,8 @@ and then input password:
 
 Upon login, you will see a list of machines that you can use on the CIT cluster along with their hardware specs. **Choose any of the** `*-pcdev*` **machines for development, but when submitting jobs to the cluster, use** `ldas-grid`.
 
+
+# Information on useful GW data-analysis resources (using `pycbc`):
+
+- How to make template banks: there are detailed tutorials on how to make a bank of templates for non-spinning binaries / aligned-spin binaries, using different algorithms [here](http://pycbc.org/pycbc/latest/html/tmpltbank.html).
+- Filtering a set of simulated signals with your template bank: [this machinery](http://pycbc.org/pycbc/latest/html/banksim.html) in pycbc works quite well for this purpose. For your project this will be utilized often.
