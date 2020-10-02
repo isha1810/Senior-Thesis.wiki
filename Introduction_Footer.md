@@ -1,5 +1,0 @@
-[1](https://arxiv.org/pdf/1211.6184.pdf)
-[2](https://arxiv.org/pdf/1409.2349.pdf)
-[3](https://arxiv.org/pdf/1508.02357.pdf)
-[4](https://arxiv.org/abs/1307.3562)
-[5](https://arxiv.org/abs/2006.12611)
