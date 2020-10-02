@@ -3,3 +3,4 @@ Gravitational-wave detectors such as LIGO, VIRGO, KAGRA can detect gravitational
 Despite the increased sensitivity of gravitational wave detectors, the gravitational wave signals detected do not cover the theoretically expected parameter space. This is because the detection of gw signals depends on the template bank - the types of waveforms and the parameter space covered by the template bank. 
 
 The detection of waveforms is biased and hence, the distribution of binary systems detected (for frequencies in the sensitivity range of detectors) does not represent the theoretical prediction of their population distribution. 
+
