@@ -4,3 +4,4 @@ Despite the increased sensitivity of gravitational wave detectors, the gravitati
 
 The detection of waveforms is biased and hence, the distribution of binary systems detected (for frequencies in the sensitivity range of detectors) does not represent the theoretical prediction of their population distribution. 
 
+So, the general goal with matched filter searches is to construct a template bank that is able to recover the most SNR when match filtered with waveform while also covering a large fraction of parameter space.  
